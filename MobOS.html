@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир Мобильных ОС</title>
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="MobOS.css">
+    <!-- Иконки FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Боковая навигация -->
+<div class="sn-wrapper">
+  <!-- Кнопка-гамбургер -->
+  <button class="sn-toggle-btn" aria-label="Открыть меню" aria-expanded="false">
+    <span class="sn-line"></span>
+    <span class="sn-line"></span>
+    <span class="sn-line"></span>
+  </button>
+
+  <!-- Затемнение фона -->
+  <div class="sn-overlay"></div>
+
+  <!-- Панель навигации -->
+  <nav class="sn-panel" aria-hidden="true">
+    <div class="sn-header">
+      <span class="sn-logo">Навигация</span>
+      <button class="sn-close-btn" aria-label="Закрыть меню">&times;</button>
+    </div>
+    <ul class="sn-nav-list">
+      <li><a href="index.html" class="sn-nav-link">Главная</a></li>
+      <li><a href="AllInfo.html" class="sn-nav-link">Что это?</a></li>
+      <li><a href="MobOS.html" class="sn-nav-link">Мобильные ОС</a></li>
+      <li><a href="ServerOS.html" class="sn-nav-link">Серверные ОС</a></li>
+      <li><a href="PkOS.html" class="sn-nav-link">Компьютерные ОС</a></li>
+      <li><a href="update.html" class="sn-nav-link">Что нового?</a></li>
+      <li><a href="about.html" class="sn-nav-link">Автор</a></li>
+    </ul>
+  </nav>
+</div>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <h1>Mobile OS Hub</h1>
+        </div>
+        <p class="subtitle">Сравнение лидеров мобильного рынка: Android, iOS и HarmonyOS</p>
+    </header>
+
+    <main class="tabs-container">
+        <div class="tabs">
+            <div class="tab android-tab active" data-tab="android">
+                <i class="fa-brands fa-android"></i> Android
+            </div>
+            <div class="tab ios-tab" data-tab="ios">
+                <i class="fa-brands fa-apple"></i> iOS
+            </div>
+            <div class="tab harmony-tab" data-tab="harmony">
+                <i class="fa-solid fa-infinity"></i> HarmonyOS
+            </div>
+        </div>
+
+        <!-- Android Content -->
+        <div id="android" class="tab-content active">
+            <div class="os-header">
+                <i class="fa-brands fa-android os-icon android-icon"></i>
+                <div>
+                    <h2 class="os-title">Android</h2>
+                    <p class="os-description">Самая популярная мобильная ОС в мире, разработанная Google. Основана на ядре Linux.</p>
+                </div>
+            </div>
+            <div class="content-grid">
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-info-circle"></i> Особенности</h3>
+                    <p>Android известен своей открытостью и гибкостью. Пользователи могут полностью настраивать интерфейс, устанавливать приложения из сторонних источников и получать доступ к файловой системе.</p>
+                    <p>Поддерживается огромным количеством производителей: Samsung, Xiaomi, Pixel, OnePlus и другими.</p>
+                </div>
+                <div class="image-gallery">
+                    <!-- Плейсхолдер картинки -->
+                    <img src="https://avplaza.ru/upload/iblock/ae3/i6c4txtcwaspfyp9vrsu1ljokli5mr8p.jpg" alt="Android Interface" class="os-image">
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-code-branch"></i> Версии и обновления</h3>
+                    <ul class="version-list">
+                        <li><i class="fa-solid fa-check"></i> Android 14 (Upside Down Cake)</li>
+                        <li><i class="fa-solid fa-check"></i> Android 13 (Tiramisu)</li>
+                        <li><i class="fa-solid fa-check"></i> Android 12 (Snow Cone)</li>
+                    </ul>
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-star"></i> Плюсы</h3>
+                    <p>Широкий выбор устройств, кастомизация, интеграция с сервисами Google, многозадачность.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- iOS Content -->
+        <div id="ios" class="tab-content">
+            <div class="os-header">
+                <i class="fa-brands fa-apple os-icon ios-icon"></i>
+                <div>
+                    <h2 class="os-title">iOS</h2>
+                    <p class="os-description">Закрытая экосистема от Apple, известная своей безопасностью, плавностью и премиальным дизайном.</only>
+                </div>
+            </div>
+            <div class="content-grid">
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-shield-halved"></i> Безопасность и Экосистема</h3>
+                    <p>iOS работает исключительно на устройствах iPhone. Жесткая модерация App Store гарантирует высокое качество приложений и безопасность данных.</p>
+                    <p>Бесшовная интеграция с Mac, iPad и Apple Watch через AirDrop и iCloud.</p>
+                </div>
+                <div class="image-gallery">
+                    <!-- Плейсхолдер картинки -->
+                    <img src="https://s0.rbk.ru/v6_top_pics/media/img/6/50/347708905852506.webp" alt="iOS Interface" class="os-image">
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-layer-group"></i> Интерфейс</h3>
+                    <p>Минималистичный дизайн, жесты управления, виджеты на домашнем экране и библиотека приложений.</p>
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-clock"></i> Актуальная версия</h3>
+                    <ul class="version-list">
+                        <li><i class="fa-brands fa-apple"></i> iOS 17 (Сейчас)</li>
+                        <li><i class="fa-brands fa-apple"></i> iOS 16 (Lock Screen customization)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- HarmonyOS Content -->
+        <div id="harmony" class="tab-content">
+            <div class="os-header">
+                <i class="fa-solid fa-infinity os-icon harmony-icon"></i>
+                <div>
+                    <h2 class="os-title">HarmonyOS</h2>
+                    <p class="os-description">Распределенная операционная система от Huawei, созданная для объединения всех устройств в единую сеть.</p>
+                </div>
+            </div>
+            <div class="content-grid">
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-network-wired"></i> Суперустройство</h3>
+                    <p>Главная фишка — способность легко соединять смартфоны, планшеты, умный дом и автомобили в одно "Суперустройство". Позволяет передавать задачи между устройствами мгновенно.</p>
+                </div>
+                <div class="image-gallery">
+                    <!-- Плейсхолдер картинки -->
+                    <img src="https://www.huaweicentral.com/wp-content/uploads/2025/10/HarmonyOS-6-devices-1000x576.jpg" alt="Huawei Technology" class="os-image">
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-microchip"></i> Технологии</h3>
+                    <p>Использует микроядерную архитектуру. Оптимизирована для работы даже на устройствах с малым объемом памяти. Поддерживает запуск Android-приложений (в старых версиях) и нативных Harmony-приложений.</p>
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-globe"></i> Развитие</h3>
+                    <p>Активно развивается в Китае и расширяется на глобальные рынки, особенно в сегменте IoT (Интернет вещей).</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="author">NAZGID</div>
+        <div class="social-links">
+            <a href="https://dzen.ru/chillrok?share_to=link" class="social-link">
+                <i class="fab fa-yandex"></i>
+            </a>
+            <a href="https://t.me/chillrok" class="social-link">
+                <i class="fab fa-telegram"></i>
+            </a>
+            <a href="https://github.com/NaZzmutdinoVv" class="social-link">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+        <div class="copyright">© 2026 Справочник по операционным системам. Все права защищены.</div>
+    </footer>
+
+    <script src="allOS.js"></script>
+</body>
+</html>

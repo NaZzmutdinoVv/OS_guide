@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Операционные системы - Полный гид</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Боковая навигация -->
+<div class="sn-wrapper">
+  <!-- Кнопка-гамбургер -->
+  <button class="sn-toggle-btn" aria-label="Открыть меню" aria-expanded="false">
+    <span class="sn-line"></span>
+    <span class="sn-line"></span>
+    <span class="sn-line"></span>
+  </button>
+
+  <!-- Затемнение фона -->
+  <div class="sn-overlay"></div>
+
+  <!-- Панель навигации -->
+  <nav class="sn-panel" aria-hidden="true">
+    <div class="sn-header">
+      <span class="sn-logo">Навигация</span>
+      <button class="sn-close-btn" aria-label="Закрыть меню">&times;</button>
+    </div>
+    <ul class="sn-nav-list">
+      <li><a href="index.html" class="sn-nav-link">Главная</a></li>
+      <li><a href="AllInfo.html" class="sn-nav-link">Что это?</a></li>
+      <li><a href="MobOS.html" class="sn-nav-link">Мобильные ОС</a></li>
+      <li><a href="ServerOS.html" class="sn-nav-link">Серверные ОС</a></li>
+      <li><a href="PkOS.html" class="sn-nav-link">Компьютерные ОС</a></li>
+      <li><a href="update.html" class="sn-nav-link">Что нового?</a></li>
+      <li><a href="about.html" class="sn-nav-link">Автор</a></li>
+    </ul>
+  </nav>
+</div>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-microchip"></i>
+            <h1>Операционные системы</h1>
+        </div>
+        <p class="subtitle">Полный гид по миру операционных систем</p>
+    </header>
+
+    <main>
+        <!-- Section: Definition -->
+        <section class="definition-section">
+            <div class="container">
+                <h2><i class="fa-solid fa-book-open"></i> Что такое операционная система?</h2>
+                <div class="definition-content">
+                    <div class="definition-text">
+                        <p><strong>Операционная система (ОС)</strong> — это комплекс взаимосвязанных программ, предназначенный для управления ресурсами компьютера и создания интерфейса между пользователем и аппаратным обеспечением.</p>
+                        <p>ОС является основным программным обеспечением, которое загружается первым при включении устройства и обеспечивает работу всех остальных программ.</p>
+                    </div>
+                    <div class="definition-features">
+                        <div class="feature-card">
+                            <i class="fa-solid fa-microchip"></i>
+                            <h3>Управление ресурсами</h3>
+                            <p>Распределение процессорного времени, памяти и устройств ввода-вывода</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fa-solid fa-window-maximize"></i>
+                            <h3>Интерфейс</h3>
+                            <p>Обеспечение взаимодействия пользователя с компьютером</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fa-solid fa-folder-open"></i>
+                            <h3>Файловая система</h3>
+                            <p>Организация хранения и доступа к данным</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <h3>Безопасность</h3>
+                            <p>Защита данных и разграничение доступа</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: OS Types -->
+        <section class="os-types-section">
+            <div class="container">
+                <h2><i class="fa-solid fa-layer-group"></i> Виды операционных систем</h2>
+                <p class="section-intro">Операционные системы классифицируются по типу устройств и задачам, которые они решают</p>
+                
+                <div class="os-types-grid">
+                    <!-- Desktop OS -->
+                    <div class="os-type-card desktop-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-desktop"></i>
+                            <h3>Для ПК и ноутбуков</h3>
+                        </div>
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&q=80&w=800" alt="Desktop OS">
+                        </div>
+                        <div class="card-content">
+                            <p>Настольные операционные системы предназначены для персональных компьютеров и ноутбуков. Они обеспечивают работу с документами, мультимедиа, играми и профессиональным программным обеспечением.</p>
+                            <h4>Популярные системы:</h4>
+                            <ul class="os-list">
+                                <li><i class="fa-brands fa-windows"></i> <strong>Windows</strong> — самая распространённая ОС для ПК</li>
+                                <li><i class="fa-brands fa-apple"></i> <strong>macOS</strong> — операционная система для компьютеров Apple</li>
+                                <li><i class="fa-brands fa-linux"></i> <strong>Linux</strong> (Ubuntu, Fedora, Debian) — открытые системы</li>
+                            </ul>
+                            <a href="PkOS.html" class="card-link">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Mobile OS -->
+                    <div class="os-type-card mobile-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                            <h3>Мобильные ОС</h3>
+                        </div>
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800" alt="Mobile OS">
+                        </div>
+                        <div class="card-content">
+                            <p>Мобильные операционные системы разработаны специально для смартфонов и планшетов. Они оптимизированы для сенсорного управления, экономии заряда батареи и работы с мобильными приложениями.</p>
+                            <h4>Популярные системы:</h4>
+                            <ul class="os-list">
+                                <li><i class="fa-brands fa-android"></i> <strong>Android</strong> — самая популярная мобильная ОС</li>
+                                <li><i class="fa-brands fa-apple"></i> <strong>iOS</strong> — система для iPhone и iPad</li>
+                                <li><i class="fa-solid fa-infinity"></i> <strong>HarmonyOS</strong> — разработка Huawei</li>
+                            </ul>
+                            <a href="MobOS.html" class="card-link">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Server OS -->
+                    <div class="os-type-card server-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-server"></i>
+                            <h3>Серверные ОС</h3>
+                        </div>
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=800" alt="Server OS">
+                        </div>
+                        <div class="card-content">
+                            <p>Серверные операционные системы предназначены для управления серверами и дата-центрами. Они обеспечивают стабильную работу сетевых служб, баз данных и веб-приложений 24/7.</p>
+                            <h4>Популярные системы:</h4>
+                            <ul class="os-list">
+                                <li><i class="fa-brands fa-linux"></i> <strong>Linux Server</strong> (Ubuntu Server, RHEL)</li>
+                                <li><i class="fa-brands fa-windows"></i> <strong>Windows Server</strong> — корпоративные решения</li>
+                                <li><i class="fa-solid fa-terminal"></i> <strong>UNIX/BSD</strong> — FreeBSD, OpenBSD</li>
+                            </ul>
+                            <a href="ServerOS.html" class="card-link">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Comparison -->
+        <section class="comparison-section">
+            <div class="container">
+                <h2><i class="fa-solid fa-scale-balanced"></i> Сравнение типов ОС</h2>
+                <div class="comparison-table-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Характеристика</th>
+                                <th><i class="fa-solid fa-desktop"></i> Для ПК</th>
+                                <th><i class="fa-solid fa-mobile-screen"></i> Мобильные</th>
+                                <th><i class="fa-solid fa-server"></i> Серверные</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Основное назначение</strong></td>
+                                <td>Работа пользователя, мультимедиа, игры</td>
+                                <td>Мобильные приложения, связь</td>
+                                <td>Хостинг сервисов, обработка данных</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Интерфейс</strong></td>
+                                <td>Графический (GUI)</td>
+                                <td>Сенсорный</td>
+                                <td>Командная строка/Web-интерфейс</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Требования к ресурсам</strong></td>
+                                <td>Средние/высокие</td>
+                                <td>Низкие/средние</td>
+                                <td>Высокие</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Время работы</strong></td>
+                                <td>Периодическое</td>
+                                <td>Постоянное (с подзарядкой)</td>
+                                <td>24/7 без перерыва</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Безопасность</strong></td>
+                                <td>Средний уровень</td>
+                                <td>Высокий уровень</td>
+                                <td>Максимальный уровень</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="author">NAZGID</div>
+        <div class="social-links">
+            <a href="https://dzen.ru/chillrok?share_to=link" class="social-link">
+                <i class="fab fa-yandex"></i>
+            </a>
+            <a href="https://t.me/chillrok" class="social-link">
+                <i class="fab fa-telegram"></i>
+            </a>
+            <a href="https://github.com/NaZzmutdinoVv" class="social-link">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+        <div class="copyright">© 2026 Справочник по операционным системам. Все права защищены.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

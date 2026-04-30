@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Об авторе - ОС Гид</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Боковая навигация -->
+<div class="sn-wrapper">
+  <!-- Кнопка-гамбургер -->
+  <button class="sn-toggle-btn" aria-label="Открыть меню" aria-expanded="false">
+    <span class="sn-line"></span>
+    <span class="sn-line"></span>
+    <span class="sn-line"></span>
+  </button>
+
+  <!-- Затемнение фона -->
+  <div class="sn-overlay"></div>
+
+  <!-- Панель навигации -->
+  <nav class="sn-panel" aria-hidden="true">
+    <div class="sn-header">
+      <span class="sn-logo">Навигация</span>
+      <button class="sn-close-btn" aria-label="Закрыть меню">&times;</button>
+    </div>
+    <ul class="sn-nav-list">
+      <li><a href="index.html" class="sn-nav-link">Главная</a></li>
+      <li><a href="AllInfo.html" class="sn-nav-link">Что это?</a></li>
+      <li><a href="MobOS.html" class="sn-nav-link">Мобильные ОС</a></li>
+      <li><a href="ServerOS.html" class="sn-nav-link">Серверные ОС</a></li>
+      <li><a href="PkOS.html" class="sn-nav-link">Компьютерные ОС</a></li>
+      <li><a href="update.html" class="sn-nav-link">Что нового?</a></li>
+      <li><a href="about.html" class="sn-nav-link">Автор</a></li>
+    </ul>
+  </nav>
+</div>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-user-pen"></i>
+            <h1>Об авторе</h1>
+        </div>
+        <p class="subtitle">Создатель и разработчик проекта</p>
+    </header>
+
+    <main class="author-container">
+        <!-- Карточка автора -->
+        <section class="author-profile">
+            <div class="avatar-wrapper">
+                <i class="fa-solid fa-code"></i>
+            </div>
+            <div class="author-info">
+                <h2 class="author-name">@NAZGID</h2>
+                <span class="author-role">Fullstack разработчик & Автор контента</span>
+                <p class="author-bio">
+                    Энтузиаст информационных технологий с глубокой экспертизой в архитектуре операционных систем. 
+                    увлекаюсь анализом, сравнением и популяризацией современных ОС уже более 2 лет. 
+                    Этот проект создан с целью сделать сложные технические концепции понятными, структурированными и доступными каждому пользователю.
+                </p>
+                <div class="social-links-inline">
+                    <a href="https://github.com/NaZzmutdinoVv" class="social-btn" title="GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://t.me/chillrok" class="social-btn" title="Telegram"><i class="fa-brands fa-telegram"></i> Telegram</a>
+                    <a href="https://youtube.com/@the_nazzgid?si=ZG96W7yK8DCt98J8" class="social-btn" title="YouTube"><i class="fa-brands fa-youtube"></i> YouTube</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Информация о проекте -->
+        <section class="project-info">
+            <h2><i class="fa-solid fa-diagram-project"></i> О проекте</h2>
+            <p class="project-desc">
+                Проект «ОС Гид» был создан с целью систематизировать знания об операционных системах в удобном формате. 
+                Здесь вы найдете подробные обзоры мобильных, десктопных и серверных ОС, сравнительные таблицы и актуальную информацию о новинках индустрии. 
+                Разработка велась с нуля в течение 4 месяцев, с особым вниманием к адаптивности, скорости загрузки и качеству контента.
+            </p>
+            <div class="project-stats">
+                <div class="stat-card">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Разработка</span>
+                    <strong>4 месяца</strong>
+                </div>
+                <div class="stat-card">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span>Страниц</span>
+                    <strong>6+</strong>
+                </div>
+                <div class="stat-card">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Подход</span>
+                    <strong>Детальный</strong>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-title">NAZGID</div>
+        <nav class="footer-nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="PkOS.html" class="nav-link">Для ПК</a>
+            <a href="MobOS.html" class="nav-link">Мобильные</a>
+            <a href="ServerOS.html" class="nav-link">Серверные</a>
+        </nav>
+        <p class="copyright">&copy;© 2026 Справочник по операционным системам. Все права защищены.</p>
+    </footer>
+
+    <script src="about.js"></script>
+</body>
+</html>

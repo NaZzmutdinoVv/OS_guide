@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Серверные Операционные Системы</title>
+    <link rel="stylesheet" href="ServerOS.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Боковая навигация -->
+<div class="sn-wrapper">
+  <!-- Кнопка-гамбургер -->
+  <button class="sn-toggle-btn" aria-label="Открыть меню" aria-expanded="false">
+    <span class="sn-line"></span>
+    <span class="sn-line"></span>
+    <span class="sn-line"></span>
+  </button>
+
+  <!-- Затемнение фона -->
+  <div class="sn-overlay"></div>
+
+  <!-- Панель навигации -->
+  <nav class="sn-panel" aria-hidden="true">
+    <div class="sn-header">
+      <span class="sn-logo">Навигация</span>
+      <button class="sn-close-btn" aria-label="Закрыть меню">&times;</button>
+    </div>
+    <ul class="sn-nav-list">
+      <li><a href="index.html" class="sn-nav-link">Главная</a></li>
+      <li><a href="AllInfo.html" class="sn-nav-link">Что это?</a></li>
+      <li><a href="MobOS.html" class="sn-nav-link">Мобильные ОС</a></li>
+      <li><a href="ServerOS.html" class="sn-nav-link">Серверные ОС</a></li>
+      <li><a href="PkOS.html" class="sn-nav-link">Компьютерные ОС</a></li>
+      <li><a href="update.html" class="sn-nav-link">Что нового?</a></li>
+      <li><a href="about.html" class="sn-nav-link">Автор</a></li>
+    </ul>
+  </nav>
+</div>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-server"></i>
+            <h1>Server OS Hub</h1>
+        </div>
+        <p class="subtitle">Профессиональные операционные системы для серверов и дата-центров</p>
+    </header>
+
+    <main class="tabs-container">
+        <div class="tabs">
+            <div class="tab linux-tab active" data-tab="linux">
+                <i class="fa-brands fa-linux"></i> Linux Server
+            </div>
+            <div class="tab windows-tab" data-tab="windows">
+                <i class="fa-brands fa-windows"></i> Windows Server
+            </div>
+            <div class="tab unix-tab" data-tab="unix">
+                <i class="fa-solid fa-terminal"></i> UNIX/BSD
+            </div>
+        </div>
+
+        <!-- Linux Content -->
+        <div id="linux" class="tab-content active">
+            <div class="os-header">
+                <i class="fa-brands fa-linux os-icon linux-icon"></i>
+                <div>
+                    <h2 class="os-title">Linux Server</h2>
+                    <p class="os-description">Наиболее популярная платформа для серверов, известная своей стабильностью, безопасностью и гибкостью.</p>
+                </div>
+            </div>
+            <div class="content-grid">
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-info-circle"></i> Основные дистрибутивы</h3>
+                    <p>Linux предлагает множество дистрибутивов для серверов, каждый со своими особенностями и целевой аудиторией.</p>
+                    <ul class="version-list">
+                        <li><i class="fa-brands fa-ubuntu"></i> Ubuntu Server LTS</li>
+                        <li><i class="fa-brands fa-redhat"></i> Red Hat Enterprise Linux (RHEL)</li>
+                        <li><i class="fa-brands fa-fedora"></i> CentOS/Rocky Linux</li>
+                        <li><i class="fa-brands fa-debian"></i> Debian</li>
+                    </ul>
+                </div>
+                <div class="image-gallery">
+                    <img src="https://www.wilivm.com/wp-content/uploads/2024/01/2.jpg" alt="Linux Server" class="os-image">
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-shield-halved"></i> Преимущества</h3>
+                    <p>Открытый исходный код, бесплатность (большинства дистрибутивов), огромная поддержка сообщества, высокая безопасность, гибкая настройка.</p>
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-code"></i> Применение</h3>
+                    <p>Веб-серверы (Apache, Nginx), базы данных (MySQL, PostgreSQL), облачные платформы, контейнеризация (Docker, Kubernetes), системы виртуализации.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Windows Server Content -->
+        <div id="windows" class="tab-content">
+            <div class="os-header">
+                <i class="fa-brands fa-windows os-icon windows-icon"></i>
+                <div>
+                    <h2 class="os-title">Windows Server</h2>
+                    <p class="os-description">Корпоративная серверная ОС от Microsoft с полной интеграцией в экосистему продуктов Microsoft.</p>
+                </div>
+            </div>
+            <div class="content-grid">
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-network-wired"></i> Ключевые функции</h3>
+                    <p>Active Directory для управления доменами, Hyper-V для виртуализации, IIS для веб-хостинга, PowerShell для автоматизации.</p>
+                </div>
+                <div class="image-gallery">
+                    <img src="https://thecommunity.ru/uploads/posts/2021-09/1630520440_39396.jpg" alt="Windows Server" class="os-image">
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-layer-group"></i> Версии</h3>
+                    <ul class="version-list">
+                        <li><i class="fa-solid fa-check"></i> Windows Server 2022</li>
+                        <li><i class="fa-solid fa-check"></i> Windows Server 2019</li>
+                        <li><i class="fa-solid fa-check"></i> Windows Server 2016</li>
+                    </ul>
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-building"></i> Применение</h3>
+                    <p>Корпоративные сети, файловые серверы, почтовые серверы (Exchange), системы управления базами данных (SQL Server), терминальные серверы.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- UNIX/BSD Content -->
+        <div id="unix" class="tab-content">
+            <div class="os-header">
+                <i class="fa-solid fa-terminal os-icon unix-icon"></i>
+                <div>
+                    <h2 class="os-title">UNIX/BSD</h2>
+                    <p class="os-description">Классические серверные системы с акцентом на стабильность, безопасность и производительность.</p>
+                </div>
+            </div>
+            <div class="content-grid">
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-database"></i> Основные системы</h3>
+                    <ul class="version-list">
+                        <li><i class="fa-solid fa-server"></i> FreeBSD - высокая производительность сети</li>
+                        <li><i class="fa-solid fa-server"></i> OpenBSD - максимальная безопасность</li>
+                        <li><i class="fa-solid fa-server"></i> NetBSD - портативность</li>
+                        <li><i class="fa-solid fa-server"></i> macOS Server (на базе Darwin/BSD)</li>
+                    </ul>
+                </div>
+                <div class="image-gallery">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/FreeBSD_13.0_boot_loader_autoboot_screenshot.png" alt="UNIX Server Room" class="os-image">
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-lock"></i> Особенности</h3>
+                    <p>Лицензия BSD (более свободная чем GPL), стабильность enterprise-уровня, продвинутые сетевые возможности, ZFS файловая система (в FreeBSD).</p>
+                </div>
+                <div class="info-section">
+                    <h3><i class="fa-solid fa-microchip"></i> Применение</h3>
+                    <p>Высоконагруженные веб-серверы, системы хранения данных (NAS), файрволы и маршрутизаторы (pfSense на базе FreeBSD), научные вычисления.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="author">NAZGID</div>
+        <div class="social-links">
+            <a href="https://dzen.ru/chillrok?share_to=link" class="social-link">
+                <i class="fab fa-yandex"></i>
+            </a>
+            <a href="https://t.me/chillrok" class="social-link">
+                <i class="fab fa-telegram"></i>
+            </a>
+            <a href="https://github.com/NaZzmutdinoVv" class="social-link">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+        <div class="copyright">© 2026 Справочник по операционным системам. Все права защищены.</div>
+    </footer>
+
+    <script src="allOS.js"></script>
+</body>
+</html>
