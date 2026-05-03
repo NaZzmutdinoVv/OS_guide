@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О проекте - ОС Гид</title>
+    <link rel="stylesheet" href="info.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Боковая навигация -->
+<div class="sn-wrapper">
+  <!-- Кнопка-гамбургер -->
+  <button class="sn-toggle-btn" aria-label="Открыть меню" aria-expanded="false">
+    <span class="sn-line"></span>
+    <span class="sn-line"></span>
+    <span class="sn-line"></span>
+  </button>
+
+  <!-- Затемнение фона -->
+  <div class="sn-overlay"></div>
+
+  <!-- Панель навигации -->
+  <nav class="sn-panel" aria-hidden="true">
+    <div class="sn-header">
+      <span class="sn-logo">Навигация</span>
+      <button class="sn-close-btn" aria-label="Закрыть меню">&times;</button>
+    </div>
+    <ul class="sn-nav-list">
+      <li><a href="index.html" class="sn-nav-link">Главная</a></li>
+      <li><a href="info.html" class="sn-nav-link">Что это?❗️</a></li>
+      <li><a href="MobOS.html" class="sn-nav-link">Мобильные ОС📱</a></li>
+      <li><a href="ServerOS.html" class="sn-nav-link">Серверные ОС💽</a></li>
+      <li><a href="PkOS.html" class="sn-nav-link">Компьютерные ОС🖥</a></li>
+      <li><a href="update.html" class="sn-nav-link">Что нового❓</a></li>
+      <li><a href="about.html" class="sn-nav-link">Автор👑</a></li>
+    </ul>
+  </nav>
+</div>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-compass"></i>
+            <h1>О проекте</h1>
+        </div>
+        <p class="subtitle">История, цели и планы развития ОС Гид</p>
+    </header>
+
+    <main class="project-container">
+        <!-- Цель проекта -->
+        <section class="section-card mission-card">
+            <h2><i class="fa-solid fa-bullseye"></i> Зачем создан проект?</h2>
+            <p>
+                Мир операционных систем постоянно меняется: выходят новые версии, появляются альтернативные ядра, а требования пользователей растут. 
+                Я создал <strong>«ОС Гид»</strong>, чтобы стать надёжным компасом в этом море информации. 
+                Моя миссия — предоставить структурированные, объективные и понятные материалы, которые помогут как новичкам выбрать свою первую ОС, 
+                так и специалистам быстро освежить знания о серверных и мобильных платформах.
+            </p>
+        </section>
+
+        <!-- Задачи -->
+        <section class="section-card tasks-card">
+            <h2><i class="fa-solid fa-list-check"></i> Ключевые задачи</h2>
+            <div class="tasks-grid">
+                <div class="task-item">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <h3>Объективность</h3>
+                    <p>Честное сравнение без рекламы и предвзятости. Только факты, тесты и реальные сценарии использования.</p>
+                </div>
+                <div class="task-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <h3>Актуальность</h3>
+                    <p>Регулярное обновление информации о версиях, патчах безопасности и новых функциях ОС.</p>
+                </div>
+                <div class="task-item">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <h3>Доступность</h3>
+                    <p>Сложные технические термины объясняются простым языком с визуальными примерами.</p>
+                </div>
+                <div class="task-item">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <h3>Адаптивность</h3>
+                    <p>Идеальное отображение на любых устройствах: от смартфонов до широкоформатных мониторов.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Будущее развитие -->
+        <section class="section-card future-card">
+            <h2><i class="fa-solid fa-rocket"></i> Планы на будущее</h2>
+            <p>
+                Проект находится в активной фазе развития. В ближайшее время мы планируем:
+            </p>
+            <ul class="future-list">
+                <li><i class="fa-solid fa-check-circle"></i> Добавить раздел с интерактивными тестами «Какая ОС подходит именно вам?»</li>
+                <li><i class="fa-solid fa-check-circle"></i> Запустить базу знаний по настройке, оптимизации и решению типичных ошибок</li>
+                <li><i class="fa-solid fa-check-circle"></i> Внедрить систему комментариев и сообщество для обмена опытом</li>
+                <li><i class="fa-solid fa-check-circle"></i> Выпустить видео-разборы и подкасты о новинках индустрии</li>
+            </ul>
+        </section>
+
+        <!-- Карточка автора -->
+        <section class="section-card author-section">
+            <h2><i class="fa-solid fa-user"></i> Автор проекта</h2>
+            <div class="author-card">
+                <div class="author-avatar">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <div class="author-info">
+                    <h3 class="author-nick">@NAZGID</h3>
+                    <span class="author-role">Создатель, редактор и разработчик</span>
+                    <p class="author-desc">
+                        Исследую архитектуру операционных систем с 2024 года. Объединяю техническую экспертизу и навыки веб-разработки, 
+                        чтобы делать сложные технологии понятными для каждого.
+                    </p>
+                    <div class="social-icons">
+                        <a href="https://t.me/chillrok" class="social-icon tg" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="https://www.tiktok.com/@nazzgid_fyt3?_r=1&_t=ZS-963Zz3RfyDZ" class="social-icon tt" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://youtube.com/@the_nazzgid?si=ZG96W7yK8DCt98J8" class="social-icon yt" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://dzen.ru/chillrok?share_to=link" class="social-icon zen" title="Дзен"><i class="fa-solid fa-fire"></i></a>
+                        <a href="https://github.com/NaZzmutdinoVv" class="social-icon gh" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="author">N A Z G I D</div>
+        <p class="copyright">&copy; 2026 Справочник по операционным системам. Все права защищены.</p>
+    </footer>
+
+    <script src="allOS.js"></script>
+</body>
+</html>
